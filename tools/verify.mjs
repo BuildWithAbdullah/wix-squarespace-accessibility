@@ -77,7 +77,9 @@ ok(textFiles.length > 40, 'the tree has the files this check expects to scan');
 const ALLOWED_HOSTS = [
   'github.com',            /* links to sibling repositories */
   'www.w3.org',            /* success criterion references */
-  'cdn.jsdelivr.net'       /* the optional CDN loader, named in the README */
+  'cdn.jsdelivr.net',      /* the optional CDN loader, named in the README */
+  'workwithabdullah.dev',  /* the author's own sites, README footer */
+  'webwrightlabs.com'
 ];
 
 const urlPattern = /https?:\/\/([a-z0-9.-]+)/gi;
